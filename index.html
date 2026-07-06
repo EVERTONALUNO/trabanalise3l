@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📱 Tech vs. Leitura | Ciência de Dados</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>📱 Conexão vs. Leitura</h1>
+            <p>Análise do impacto do tempo de tela no hábito da leitura entre os jovens</p>
+        </header>
+
+        <section>
+            <h2>🔍 O Problema Analisado</h2>
+            <p>Com o avanço das redes sociais e do entretenimento rápido pelos smartphones, o hábito de ler livros impressos ou digitais parece estar perdendo espaço na rotina dos adolescentes. Esta pesquisa busca entender se existe uma relação direta entre o excesso de horas gastas no celular e a diminuição da leitura mensal.</p>
+        </section>
+
+        <section>
+            <h2>📊 A Pesquisa Realizada</h2>
+            <p>Coletamos dados quantitativos através de entrevistas diretas com <strong>18 adolescentes</strong> da nossa comunidade escolar. Perguntamos duas variáveis principais de suas rotinas diárias e mensais: a média de horas gastas no celular por dia e a quantidade de livros lidos por mês.</p>
+            
+            <div class="metrics-grid">
+                <div class="card card-purple">
+                    <h3>Total de Entrevistados</h3>
+                    <div class="value">18</div>
+                </div>
+                <div class="card card-orange">
+                    <h3>Média de Tela / Dia</h3>
+                    <div class="value">6.6h</div>
+                </div>
+                <div class="card card-green">
+                    <h3>Não Leem Nenhum Livro</h3>
+                    <div class="value">55.5%</div>
+                </div>
+                <div class="card card-blue">
+                    <h3>Máximo de Livros/Mês</h3>
+                    <div class="value">6</div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>📊 Gráficos Estatísticos da Pesquisa</h2>
+            <p>Gráficos comparativos gerados a partir do cruzamento de dados dos 18 alunos entrevistados:</p>
+            
+            <div class="chart-container">
+                <h3>Distribuição de Livros Lidos por Mês (Qtd. Alunos)</h3>
+                
+                <div class="chart-row">
+                    <div class="chart-label">Nenhum Livro</div>
+                    <div class="chart-bar-wrapper">
+                        <div class="chart-bar bar-red" style="width: 55.5%;">55.5% (10 alunos)</div>
+                    </div>
+                </div>
+                
+                <div class="chart-row">
+                    <div class="chart-label">1 a 2 Livros</div>
+                    <div class="chart-bar-wrapper">
+                        <div class="chart-bar bar-blue" style="width: 33.3%;">33.3% (6 alunos)</div>
+                    </div>
+                </div>
+                
+                <div class="chart-row">
+                    <div class="chart-label">3 ou mais Livros</div>
+                    <div class="chart-bar-wrapper">
+                        <div class="chart-bar bar-green" style="width: 11.2%;">11.2% (2 alunos)</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chart-container" style="margin-top: 30px;">
+                <h3>Média de Horas de Celular por Grupo de Leitura</h3>
+                
+                <div class="chart-row">
+                    <div class="chart-label">Quem lê 3+ livros</div>
+                    <div class="chart-bar-wrapper">
+                        <div class="chart-bar bar-green" style="width: 25%;">2.5 horas/dia</div>
+                    </div>
+                </div>
+                
+                <div class="chart-row">
+                    <div class="chart-label">Quem lê 1-2 livros</div>
+                    <div class="chart-bar-wrapper">
+                        <div class="chart-bar bar-blue" style="width: 54%;">5.4 horas/dia</div>
+                    </div>
+                </div>
+                
+                <div class="chart-row">
+                    <div class="chart-label">Quem não lê livros</div>
+                    <div class="chart-bar-wrapper">
+                        <div class="chart-bar bar-red" style="width: 78%;">7.8 horas/dia</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>📈 Análise Prática da Ciência de Dados</h2>
+            <p>Ao cruzarmos as informações fornecidas pelos alunos, identificamos um padrão claro de comportamento:</p>
+            <p>• <strong>O Grupo de Alto Risco:</strong> Os alunos que passam de 7 a 18 horas diárias nas telas (como João, Tiago e Gabriel Vinícius) apresentam uma taxa de leitura quase nula, com raras exceções.</p>
+            <p>• <strong>O Grupo de Equilíbrio:</strong> Os participantes que leem mais de 3 livros por mês (como Greick e Murilo) limitam o uso do celular para uma média saudável de 1 a 4 horas por dia.</p>
+            <p>• <strong>Conclusão sobre os dados:</strong> A falta de leitura está diretamente associada ao uso desregulado do smartphone. Mais da metade dos entrevistados (10 de 18) não lê nenhum livro no mês.</p>
+        </section>
+
+        <section>
+            <h2>📱 Simulador de Hábito Digital</h2>
+            <p>Insira seus dados abaixo para que nossa IA escolar compare seu perfil com os dados coletados na pesquisa:</p>
+            
+            <div class="simulator">
+                <div class="input-group">
+                    <label for="hoursInput">Quantas horas você usa o celular por dia?</label>
+                    <input type="number" id="hoursInput" min="0" max="24" placeholder="Ex: 5">
+                </div>
+                
+                <div class="input-group">
+                    <label for="booksInput">Quantos livros você lê por mês?</label>
+                    <input type="number" id="booksInput" min="0" max="100" placeholder="Ex: 2">
+                </div>
+                
+                <button onclick="calcularPerfil()">Analisar Meu Perfil</button>
+                
+                <div id="resultadoSimulacao" class="result-box"></div>
+            </div>
+        </section>
+
+        <section>
+            <h2>💡 Sugestões de Solução</h2>
+            <ul class="solutions-list">
+                <li><strong>Regra dos 30 minutos:</strong> Substituir os últimos 30 minutos de tela antes de dormir pela leitura de um livro físico.</li>
+                <li><strong>Aplicativos de Bloqueio:</strong> Utilizar ferramentas nativas do celular para limitar o tempo de uso diário de redes sociais para no máximo 3 horas.</li>
+                <li><strong>Clubes de Leitura Gamificados:</strong> Criar desafios escolares onde a leitura de livros gera pontuações e recompensas para os alunos.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>🏁 Conclusão Final</h2>
+            <p>A Ciência de Dados nos prova que o smartphone pode ser um grande distrator quando não monitorado. Encontrar o equilíbrio digital não significa abandonar a tecnologia, mas sim abrir espaço na rotina para que o conhecimento e o foco proporcionados pela leitura não desapareçam na nossa geração.</p>
+        </section>
+
+        <footer>
+            <p>© 2026 — Projeto Ciência de Dados & IA. Desenvolvido para Atividade Prática Escolar.</p>
+        </footer>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
