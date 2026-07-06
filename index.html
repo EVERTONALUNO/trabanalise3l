@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>📱 Tech vs. Leitura | Ciência de Dados</title>
-    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="index.css">
 </head>
 <body>
 
@@ -45,55 +45,52 @@
 
         <section>
             <h2>📊 Gráficos Estatísticos da Pesquisa</h2>
-            <p>Gráficos comparativos gerados a partir do cruzamento de dados dos 18 alunos entrevistados:</p>
+            <p>Abaixo estão as representações visuais geradas a partir do cruzamento de dados dos 18 alunos entrevistados:</p>
             
-            <div class="chart-container">
-                <h3>Distribuição de Livros Lidos por Mês (Qtd. Alunos)</h3>
-                
-                <div class="chart-row">
-                    <div class="chart-label">Nenhum Livro</div>
-                    <div class="chart-bar-wrapper">
-                        <div class="chart-bar bar-red" style="width: 55.5%;">55.5% (10 alunos)</div>
+            <div class="charts-wrapper">
+                <div class="chart-box">
+                    <h3>Horas Diárias de Celular (Amostras da Turma)</h3>
+                    <div class="bar-chart">
+                        <div class="chart-row">
+                            <span class="label">João</span>
+                            <div class="bar-container"><div class="bar bar-danger" style="width: 100%;">18h</div></div>
+                        </div>
+                        <div class="chart-row">
+                            <span class="label">G. Vinicius</span>
+                            <div class="bar-container"><div class="bar bar-danger" style="width: 66%;">12h</div></div>
+                        </div>
+                        <div class="chart-row">
+                            <span class="label">Tiago</span>
+                            <div class="bar-container"><div class="bar bar-warning" style="width: 44%;">8h</div></div>
+                        </div>
+                        <div class="chart-row">
+                            <span class="label">Média Geral</span>
+                            <div class="bar-container"><div class="bar bar-info" style="width: 36%;">6.6h</div></div>
+                        </div>
+                        <div class="chart-row">
+                            <span class="label">Greick</span>
+                            <div class="bar-container"><div class="bar bar-success" style="width: 5%;">1h</div></div>
+                        </div>
                     </div>
                 </div>
-                
-                <div class="chart-row">
-                    <div class="chart-label">1 a 2 Livros</div>
-                    <div class="chart-bar-wrapper">
-                        <div class="chart-bar bar-blue" style="width: 33.3%;">33.3% (6 alunos)</div>
-                    </div>
-                </div>
-                
-                <div class="chart-row">
-                    <div class="chart-label">3 ou mais Livros</div>
-                    <div class="chart-bar-wrapper">
-                        <div class="chart-bar bar-green" style="width: 11.2%;">11.2% (2 alunos)</div>
-                    </div>
-                </div>
-            </div>
 
-            <div class="chart-container" style="margin-top: 30px;">
-                <h3>Média de Horas de Celular por Grupo de Leitura</h3>
-                
-                <div class="chart-row">
-                    <div class="chart-label">Quem lê 3+ livros</div>
-                    <div class="chart-bar-wrapper">
-                        <div class="chart-bar bar-green" style="width: 25%;">2.5 horas/dia</div>
+                <div class="chart-box">
+                    <h3>Distribuição de Livros Lidos por Mês</h3>
+                    <div class="bar-chart">
+                        <div class="chart-row">
+                            <span class="label">Não leem nada</span>
+                            <div class="bar-container"><div class="bar bar-danger" style="width: 55.5%;">55.5%</div></div>
+                        </div>
+                        <div class="chart-row">
+                            <span class="label">Lêem 1 livro</span>
+                            <div class="bar-container"><div class="bar bar-warning" style="width: 27.7%;">27.7%</div></div>
+                        </div>
+                        <div class="chart-row">
+                            <span class="label">Lêem 2+ livros</span>
+                            <div class="bar-container"><div class="bar bar-success" style="width: 16.8%;">16.8%</div></div>
+                        </div>
                     </div>
-                </div>
-                
-                <div class="chart-row">
-                    <div class="chart-label">Quem lê 1-2 livros</div>
-                    <div class="chart-bar-wrapper">
-                        <div class="chart-bar bar-blue" style="width: 54%;">5.4 horas/dia</div>
-                    </div>
-                </div>
-                
-                <div class="chart-row">
-                    <div class="chart-label">Quem não lê livros</div>
-                    <div class="chart-bar-wrapper">
-                        <div class="chart-bar bar-red" style="width: 78%;">7.8 horas/dia</div>
-                    </div>
+                    <p class="chart-caption">*Mais da metade da turma está com a leitura zerada.</p>
                 </div>
             </div>
         </section>
